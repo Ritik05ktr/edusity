@@ -1,28 +1,53 @@
-**# CampusHub – Responsive University Website
+# Edusity 🎓
 
-CampusHub is a fully responsive university website built using **React** and **Vite**, featuring a dynamic testimonial slider, secure contact form, and live deployment on **Vercel**. This project showcases modern frontend development skills, responsive design, and secure form handling.
+Edusity is a modern, responsive, and performance-driven educational portal built using React.js and Vite. Designed with a mobile-first approach, the platform showcases a clean user interface for educational institutions, featuring dynamic UI components, interactive testimonials, and embedded video modals powered by state-driven logic.
 
----
-
-## 🌐 Live Demo
-
-[Click here to view live site](https://edusity-tau-ten.vercel.app/)
+🌐 **Live Demo:** [edusity-tau-ten.vercel.app](https://edusity-tau-ten.vercel.app/)
 
 ---
 
-## 🛠 Tech Stack
+## 🌟 Key Features
 
-- **Frontend:** React.js, Vite, CSS  
-- **API Integration:** Web3Forms (for contact form submissions)  
-- **Deployment:** Vercel  
-- **Environment Variables:** `.env` for secure API key management  
+- **Component-Driven Architecture:** Built completely with highly reusable React.js functional components, ensuring a clean code structure and minimal duplication.
+- **Interactive UX Elements:** Implemented a custom testimonials slider engine and dynamic video modals managed purely through React state-driven logic.
+- **Mobile-First Responsive Design:** Styled from the ground up to ensure seamless, fluid cross-device navigation across mobile, tablet, and desktop viewports.
+- **High-Speed Asset Delivery:** Optimized build sizing using Vite and deployed via Vercel for rapid content loading and global availability.
 
 ---
 
-## ✨ Features
+## 🛠️ Tech Stack
 
-- Fully responsive design for desktop, tablet, and mobile devices  
-- Testimonial slider with smooth transitions  
-- Contact form integrated with Web3Forms API  
-- Environment variables to keep API keys secure  
-- Deployed on Vercel for live production-ready access  
+- **Frontend:** React.js, JavaScript (ES6+), CSS3
+- **Build Tool:** Vite
+- **Deployment:** Vercel
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- npm or yarn package manager
+
+### Installation & Local Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Ritik05ktr/edusity.git](https://github.com/Ritik05ktr/edusity.git)
+   cd edusity
+
+2.Install project dependencies:
+npm install
+
+3.Run the development server:
+npm run dev
+
+Open http://localhost:5173 in your browser to view the application.
+
+🔒 Performance & Optimization Highlights
+Vite Ecosystem: Leveraged Vite’s fast Hot Module Replacement (HMR) and optimized Rollup bundling configuration for efficient asset optimization.
+
+State Optimization: Kept the React state local and modular to eliminate unnecessary layout shifts and re-renders during UI interactions (like opening modals or sliding reviews).
+
+Clean Layouts: Styled without heavy external UI frameworks to keep the DOM tree light and maintain fast initial loading times.
